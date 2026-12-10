@@ -226,7 +226,10 @@ def fill(form: Hwpx, conv: Hwpx, profile=None, preset=None, styler=None, only=No
                     and blank is not None:
                 new_mid.append(copy.deepcopy(blank))     # empty chapter left for the author
             if verbose:
-                print(f"  heading {k}: {txt[:24]} <- {len(content)} paragraphs")
+                kept = [norm(ptext(c))[:20] for c in content if H.key(c, None) is None and
+                        len(norm(ptext(c))) <= H.max_len and any(rx.search(ptext(c).strip()) for rx in H.levels[1:])]
+                print(f"  heading {k}: {txt[:24]} <- {len(content)} paragraphs"
+                      + (f" (DOCX subheadings the form lacks, kept as content: {kept})" if kept else ""))
         elif any(b in txt for b in boxes):
             hide = p.find(f".//{HP}pageHiding")
             if hide is not None:              # keep page-number hiding: move it into the heading

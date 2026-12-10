@@ -28,8 +28,15 @@ def cmd_convert(a):
 
 def cmd_fill_form(a):
     from .convert import fill_form
+    from .form import load_config
     only = set(a.only.split(",")) if a.only else None
-    fill_form(a.docx, a.form, a.out, preset=a.preset, profile=a.profile, only=only, font=a.font)
+    profile = load_config(a.profile) if a.profile else {}
+    for key, val in (("start", a.start), ("stop", a.stop)):
+        if val is not None:
+            profile.setdefault("region", {})[key] = val
+    if a.box:
+        profile.setdefault("remove", {})["boxes"] = a.box
+    fill_form(a.docx, a.form, a.out, preset=a.preset, profile=profile, only=only, font=a.font)
 
 
 def cmd_fix(a):
@@ -146,6 +153,9 @@ def build_parser():
     s.add_argument("docx"); s.add_argument("form"); s.add_argument("out")
     s.add_argument("--preset", help="role style preset (JSON or built-in name)")
     s.add_argument("--profile", help="form profile: headings, region, boxes to remove (TOML/JSON or built-in name)")
+    s.add_argument("--start", help="override [region].start: text the first rebuilt paragraph starts with")
+    s.add_argument("--stop", help="override [region].stop: text of the first paragraph kept as the form has it")
+    s.add_argument("--box", action="append", help="override [remove].boxes: text of guide boxes to delete (repeatable)")
     s.add_argument("--only", help="rebuild only these chapters, e.g. 1,2,ref")
     s.add_argument("--font", help="font face for all text")
     s.set_defaults(func=cmd_fill_form)

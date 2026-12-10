@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: convert-with-house-style
+expected_outcome: |
+  An HWPX converted from content.docx using fonts bundled with Hangul (함초롬 family), headings larger and bold than body text, the indented quote paragraph and the link with '&' preserved, and hwpx check reports OK.
+context:
+  scaffold_script: place-files.sh

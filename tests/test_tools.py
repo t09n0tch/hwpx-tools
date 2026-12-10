@@ -118,3 +118,12 @@ def test_fix_fills_empty_cells(work, tmp_path):
     assert any("without a paragraph" in p for p in check(broken))
     assert main(["fix", str(broken), str(tmp_path / "fixed.hwpx")]) == 0
     assert check(tmp_path / "fixed.hwpx") == []
+
+
+def test_fill_form_flags_override_profile(work):
+    out = work / "flags.hwpx"
+    assert main(["fill-form", str(work / "content.docx"), str(work / "form.hwpx"), str(out),
+                 "--profile", "generic", "--stop", "※부록", "--box", "작성요령(제출시삭제할것)"]) == 0
+    ps = [p.strip() for p in paras(out)]
+    assert "이 문단은 그대로 남아야 합니다." in ps
+    assert not any("작성 요령" in p for p in ps)

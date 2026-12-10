@@ -23,7 +23,7 @@ def outline(doc: Hwpx, width=100):
             t = p.find(f".//{HP}tbl")
             if t is not None:
                 sz = t.find(HP + "sz")
-                extra = f" tbl {t.get('rowCnt')}x{t.get('colCnt')} w={int(sz.get('width')) / MM:.0f}mm"
+                extra = f" tbl {t.get('rowCnt')}rows x {t.get('colCnt')}cols w={int(sz.get('width')) / MM:.0f}mm"
             for pic in p.findall(f".//{HP}pic")[:1]:
                 cs = pic.find(HP + "curSz")
                 extra += f" pic {int(cs.get('width')) / MM:.0f}x{int(cs.get('height')) / MM:.0f}mm"

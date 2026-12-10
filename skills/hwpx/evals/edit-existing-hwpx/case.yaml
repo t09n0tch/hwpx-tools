@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: edit-existing-hwpx
+expected_outcome: |
+  A new HWPX (final.hwpx left as it was) where the phrase is reverted, the figure-1 picture is 100 mm wide with its aspect ratio kept, its bottom outer margin is 2 mm, and hwpx check reports OK.
+context:
+  scaffold_script: place-files.sh

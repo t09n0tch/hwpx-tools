@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: fill-form-with-guide-boxes
+expected_outcome: |
+  An HWPX file built from form.hwpx: content.docx's paragraphs sit under the matching form headings (1., 2., 1), 2), 참고문헌), both 작성 요령 boxes are gone, the cover table's 과제명 cells hold 예시 연구과제 / An Example Project, the 부록 paragraph is unchanged, and hwpx check reports OK. The reply says what still needs checking in Hangul.
+context:
+  scaffold_script: place-files.sh
