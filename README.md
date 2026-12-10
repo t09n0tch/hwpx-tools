@@ -15,7 +15,7 @@ Python 3.11 이상과 [pandoc](https://pandoc.org/installing.html)이 필요합�
 
 ```bash
 brew install pandoc                     # Windows: winget install pandoc
-pip install git+https://github.com/OWNER/hwpx-tools
+pip install git+https://github.com/t09n0tch/hwpx-tools
 ```
 
 설치하면 `hwpx` 명령이 생깁니다. `hwpx -h`, `hwpx <명령> -h`로 옵션을 볼 수 있습니다.
@@ -25,7 +25,7 @@ pip install git+https://github.com/OWNER/hwpx-tools
 `skills/hwpx/`는 Claude Code 스킬입니다. 연결해 두면 "이 docx를 이 한글 양식에 넣어줘"처럼만 말해도 Claude가 이 도구로 작업합니다(입력 점검 → 변환·양식 채우기 → 점검 → 한글에서 확인할 것 안내).
 
 ```bash
-git clone https://github.com/OWNER/hwpx-tools ~/hwpx-tools
+git clone https://github.com/t09n0tch/hwpx-tools ~/hwpx-tools
 uv tool install -e ~/hwpx-tools              # hwpx 명령 (또는 pip install -e ~/hwpx-tools)
 ln -s ~/hwpx-tools/skills/hwpx ~/.claude/skills/hwpx
 ```

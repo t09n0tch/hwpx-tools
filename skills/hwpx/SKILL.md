@@ -17,8 +17,8 @@ hwpx --version            # hwpx-tools
 pandoc --version | head -1
 ```
 
-If `hwpx` is missing: `pip install git+https://github.com/OWNER/hwpx-tools` (or
-`uv tool install git+https://github.com/OWNER/hwpx-tools`). pandoc: `brew install pandoc`
+If `hwpx` is missing: `pip install git+https://github.com/t09n0tch/hwpx-tools` (or
+`uv tool install git+https://github.com/t09n0tch/hwpx-tools`). pandoc: `brew install pandoc`
 (macOS) / `winget install pandoc` (Windows). Python 3.11+.
 
 ## 1. Look at the inputs first
