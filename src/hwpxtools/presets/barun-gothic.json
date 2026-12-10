@@ -1,0 +1,18 @@
+{
+ "_about": "나눔바른고딕 보고서체: 장 제목 18pt(번호 자홍), 소제목 14pt(번호 흰 글자·자홍 음영), 본문 10pt 장평 96% 자간 -5% 줄간격 160%. 나눔바른고딕(TTF판) 설치 필요. para = [정렬, 왼쪽, 들여쓰기, 위, 아래, 줄간격%, 다음문단과붙임], 단위 1/100pt",
+ "heading": {"face": "나눔바른고딕", "size": 18, "bold": true, "ratio": 97, "spacing": -2,
+             "para": ["LEFT", 0, 0, 0, 400, 130, true], "number": {"color": "#C8025A"}, "chapter_gap": 0},
+ "subhead": {"face": "나눔바른고딕", "size": 14, "bold": true, "ratio": 97, "spacing": -2,
+             "para": ["LEFT", 0, 0, 0, 600, 130, true],
+             "number": {"color": "#FFFFFF", "shade": "#C8025A", "pad": true, "paren": false}},
+ "subhead2": {"face": "나눔바른고딕", "size": 12, "bold": true, "ratio": 97, "spacing": -2,
+              "para": ["LEFT", 0, 0, 200, 0, 130, true], "number": {"color": "#C8025A"}},
+ "body": {"face": "나눔바른고딕", "size": 10, "bold": null, "ratio": 96, "spacing": -5,
+          "para": ["JUSTIFY", 0, 1000, 0, 0, 160, false]},
+ "caption": {"face": "나눔바른고딕", "size": 9, "bold": false, "ratio": 96, "spacing": -3,
+             "para": ["JUSTIFY", 0, 0, 0, 400, 160, false],
+             "label": {"bold": true, "color": "#147558", "spacing": -2}},
+ "pic": {"para": ["CENTER", 0, 0, 0, 0, 100, true]},
+ "cell": {"face": "나눔바른고딕", "size": 9, "ratio": 96, "spacing": -5},
+ "ref": {"face": "나눔바른고딕", "size": 9, "ratio": 96, "spacing": -1}
+}

@@ -1,0 +1,20 @@
+# 한국연구재단 연구계획서(연구내용) 양식용 설정 — hwpx fill-form --profile nrf-proposal
+# 양식의 "1. …" 장 제목과 "1) …" 소제목 아래에 DOCX 내용을 넣고, "작성 요령" 상자를 지우고,
+# "※ 대표적 연구실적" 부터는 양식 그대로 둔다. 표지의 과제명(국문/영문)은 DOCX 첫 표에서 복사.
+
+[headings]
+outline = ['^(\d+)\.(?!\d)', '^(\d+)\)']
+named = { ref = '^-?\s*참고문헌' }
+max_len = 40
+
+[region]
+start = ''
+stop = '※대표적연구실적'
+
+[remove]
+boxes = ['작성요령(제출시삭제할것)']
+blank_lines = true
+
+[[copy_cells]]
+table = '과제명'
+cells = [[2, 0], [2, 1]]

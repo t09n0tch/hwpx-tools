@@ -1,0 +1,12 @@
+{
+ "_about": "한글 기본 글꼴만 사용(추가 설치 불필요): 제목 함초롬돋움, 본문 함초롬바탕 10pt 줄간격 160%. para 단위 1/100pt",
+ "heading": {"face": "함초롬돋움", "size": 15, "bold": true, "para": ["LEFT", 0, 0, 1200, 600, 130, true]},
+ "subhead": {"face": "함초롬돋움", "size": 12, "bold": true, "para": ["LEFT", 0, 0, 600, 300, 130, true]},
+ "subhead2": {"face": "함초롬돋움", "size": 11, "bold": true, "para": ["LEFT", 0, 0, 300, 0, 130, true]},
+ "body": {"face": "함초롬바탕", "size": 10, "bold": null, "para": ["JUSTIFY", 0, 1000, 0, 0, 160, false]},
+ "caption": {"face": "함초롬돋움", "size": 9, "bold": false, "para": ["CENTER", 0, 0, 0, 600, 130, false],
+             "label": {"bold": true}},
+ "pic": {"para": ["CENTER", 0, 0, 300, 0, 100, true]},
+ "cell": {"face": "함초롬돋움", "size": 9},
+ "ref": {"face": "함초롬바탕", "size": 9}
+}

@@ -1,0 +1,13 @@
+# 기본 양식 설정: "1." 장 제목과 "1)" 소제목, 이름이 '참고문헌'인 제목. 상자 문구 '작성요령'이 든 문단 삭제.
+[headings]
+outline = ['^(\d+)\.(?!\d)', '^(\d+)\)']
+named = { ref = '^-?\s*참고문헌' }
+max_len = 40
+
+[region]
+start = ''
+stop = ''
+
+[remove]
+boxes = ['작성요령']
+blank_lines = true

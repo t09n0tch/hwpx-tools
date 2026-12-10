@@ -1,0 +1,14 @@
+# examples/form.hwpx 용 양식 설정
+[headings]
+outline = ['^(\d+)\.(?!\d)', '^(\d+)\)']
+named = { ref = '^-?\s*참고문헌' }
+
+[region]
+stop = '※부록'
+
+[remove]
+boxes = ['작성요령(제출시삭제할것)']
+
+[[copy_cells]]
+table = '과제명'
+cells = [[2, 0], [2, 1]]
